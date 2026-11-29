@@ -7,7 +7,7 @@ const section=dietEl('section','','dietary-shortcuts');section.setAttribute('ari
 section.append(dietEl('div','DINE YOUR WAY','eyebrow'),dietEl('h2','Find your perfect bite.'),dietEl('p','Discover local restaurants that fit your dietary needs and lifestyle.'));
 const grid=dietEl('div','','dietary-shortcut-grid');
 for(const [k,l] of dietOptions){const link=dietEl('a','','dietary-shortcut'),i=l.indexOf(' ');link.href='/directory?diet='+encodeURIComponent(k);const icon=dietEl('span',l.slice(0,i),'dietary-shortcut-icon');icon.setAttribute('aria-hidden','true');link.append(icon,dietEl('span',l.slice(i+1).replace(/ options$/i,'')));grid.append(link)}
-const more=dietEl('a','Explore all dietary & allergy filters →','dietary-shortcut-more');more.href='/directory?dietary=1';section.append(grid,more);flavor.closest('section').after(section);return;
+const more=dietEl('a','Explore all dietary & allergy filters →','dietary-shortcut-more');more.href='/directory?dietary=1';section.append(grid,more);const dinner=document.querySelector('.dinner-callout');if(dinner)dinner.before(section);else flavor.closest('section').after(section);return;
 }
 const d=dietEl('details','','dietary-filter');d.id='dietary-filters';d.open=wanted.length>0||url.searchParams.has('dietary');const s=dietEl('summary','Dietary & allergy filters');
 const change=()=>{const n=d.querySelectorAll('input:checked').length;s.textContent='Dietary & allergy filters'+(n?' ('+n+')':'');refresh()};
