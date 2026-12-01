@@ -1,5 +1,5 @@
 function categoryRelevance(r,q,c){const primary=(r.primary_category||r.categories[0]||'').toLowerCase(),name=r.name.toLowerCase(),tags=r.categories.map(x=>x.toLowerCase());if(c!=='All food types')return primary===c.toLowerCase()?2:1;if(!q)return 0;const coffee=/^(coffee|coffee shop|coffee shops|cafe|café|bakery|bakery & coffee)$/.test(q);if(coffee){if(primary==='bakery & coffee')return /coffee/.test(name)&&q.startsWith('coffee')?4:3;return tags.includes('bakery & coffee')?2:0}if(primary.includes(q))return 3;if(tags.some(t=>t.includes(q)))return 2;return name.includes(q)?1:0}
-const featuredPriority=r=>({'Super Submarine':5,'Maple + Bacon':4,'Radius':3,'Don Quijote':2,'Gelsosomo’s Pizzeria':1}[r.name]||0);
+const featuredPriority=r=>({'Super Submarine':6,'Maple + Bacon':5,'Radius':4,'Don Quijote':3,'Martinis in Valpo':2,'Gelsosomo’s Pizzeria':1}[r.name]||0);
 // Soup display order is independent of directory placement and membership badges.
 const soupPriority=r=>({'Super Submarine':100,'Maple + Bacon':99,'Radius':98,'Don Quijote':97,'Gelsosomo’s Pizzeria':96,'Maria’s Pasta Project':50,'Kelsey’s Steak & Seafood':-10,'Brothers Breakfast & Lunch':-10}[r.name]??(r.featured?75:40));
 let managedIds=new Set();const fullDirectory=document.body.dataset.page==='directory';const pageSize=6;let visibleLimit=pageSize;
