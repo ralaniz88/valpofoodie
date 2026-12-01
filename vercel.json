@@ -25,5 +25,17 @@
     "api/seo.js": {
       "includeFiles": "restaurant.html"
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/memberships",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/memberships.html",
+      "destination": "/",
+      "permanent": false
+    }
+  ]
 }
