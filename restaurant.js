@@ -12,9 +12,9 @@ function renderProfileOffers(r,offers){
  const track=el('div');track.tabIndex=0;track.setAttribute('aria-label','Special offers from '+r.name);track.style.cssText='display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain;padding:2px 2px 12px;max-width:100%;min-width:0;box-sizing:border-box';
  for(const p of list){
   const a=el('a');a.href='/offer?id='+encodeURIComponent(p.id);a.style.cssText='display:flex;flex-direction:column;flex:0 0 '+(list.length===1?'min(100%,360px)':'min(86%,340px)')+';min-width:0;scroll-snap-align:start;border:1px solid #ded8cc;border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;background:#fff;box-sizing:border-box';
-  const art=el('div');art.style.cssText='aspect-ratio:16/9;display:grid;place-items:center;background:#f4f1eb;color:#222;text-align:center;overflow:hidden';
+  const art=el('div');art.style.cssText='position:relative;flex:none;width:100%;min-width:0;min-height:0;aspect-ratio:16/9;display:grid;place-items:center;background:#f4f1eb;color:#222;text-align:center;overflow:hidden';
   const fallback=()=>{art.replaceChildren(el('strong',p.price_text||p.title));};
-  const url=safeWeb(p.artwork_url);if(url){const img=el('img');img.src=url;img.alt='';img.loading='lazy';img.style.cssText='width:100%;height:100%;object-fit:contain;display:block';img.onerror=fallback;art.append(img)}else fallback();
+  const url=safeWeb(p.artwork_url);if(url){const img=el('img');img.src=url;img.alt='';img.loading='lazy';img.style.cssText='position:absolute;inset:0;width:100% !important;height:100% !important;max-width:100% !important;max-height:100% !important;min-width:0;min-height:0;object-fit:contain !important;object-position:center;display:block';img.onerror=fallback;art.append(img)}else fallback();
   const body=el('div');body.style.cssText='padding:14px;color:#222;display:flex;flex-direction:column;gap:7px;flex:1;overflow-wrap:anywhere';
   const tag=el('small',p.kind==='happy'?'Happy hour':'Special offer');body.append(tag);
   const title=el('h3',p.title);title.style.margin='0';body.append(title);
