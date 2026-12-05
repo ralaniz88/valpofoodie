@@ -9,7 +9,7 @@ const a=document.createElement('a');a.href=type==='vendor'?'/event-vendor?id='+e
 const label=document.createElement('small');label.textContent='Sponsored';label.style.cssText='display:block;color:#666;text-align:right;margin-bottom:4px';
 const im=document.createElement('img');im.alt=r.name+' advertisement';im.width=1200;im.height=200;im.style.cssText='display:block;width:100%;height:auto;aspect-ratio:6/1;object-fit:contain;border-radius:8px';im.loading='lazy';a.append(label,im);im.onerror=()=>a.remove();
 const advertiser=type+':'+id;let eligible=false;try{eligible=!vfExcluded()&&!navigator.webdriver&&!/bot|crawler|spider|preview/i.test(navigator.userAgent)&&!(await vfIsMaster())}catch{}
-const track=kind=>{if(!eligible)return;try{const k='vf-banner:'+advertiser+':'+kind;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch{}db.from('catering_banner_events').insert({advertiser,kind}).then(()=>{},()=>{})};
+const track=kind=>{if(!eligible)return;try{const k='vf-banner:'+advertiser+':'+kind;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch{}db.from('catering_banner_events').insert({advertiser,kind,city_slug:foodieCity}).then(()=>{},()=>{})};
 im.onload=()=>{if('IntersectionObserver'in window){const ob=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){ob.disconnect();track('impression')}},{threshold:.5});ob.observe(im)}else track('impression')};
 a.addEventListener('click',()=>track('click'));toggleWrap.after(a);im.src=url;
 }catch(e){console.warn('Banner unavailable',e)}})();
