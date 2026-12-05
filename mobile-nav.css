@@ -1,0 +1,12 @@
+/* Foodie network: Region Foodie mobile menu layout, city-specific theme. */
+.region-menu-toggle{display:none}
+@media(max-width:760px){
+body>header.region-nav-ready{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px}
+body>header.region-nav-ready>.logo{font-size:clamp(25px,6vw,35px);letter-spacing:-2px;flex:1 1 auto;min-width:0}
+body>header.region-nav-ready>.region-menu-toggle{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 15px;font-weight:700;flex:0 0 auto;background:var(--red);color:#fff}
+body>header.region-nav-ready>nav{display:none;flex-basis:100%;width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 10px;max-height:65vh;overflow-y:auto}
+body>header.region-nav-ready.region-nav-open>nav{display:grid}
+body>header.region-nav-ready>nav a{font-size:14px;line-height:1.5;padding:10px 4px;border-bottom:1px solid #e8dcc9;min-height:44px;display:flex;align-items:center;white-space:normal}
+body>header.region-nav-ready :is(a,button):focus-visible{outline:2px solid var(--red);outline-offset:3px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
