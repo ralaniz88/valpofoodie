@@ -1,0 +1,66 @@
+# Valpo Foodie
+
+> Valpo Foodie is a local dining discovery directory for Valparaiso, Indiana, also known as Valpo. Find local restaurants, daily soups, restaurant deals, happy hours, dietary options, catering and food trucks in and around the city. It is part of the Region Foodie network.
+
+Base URL: https://www.valpofoodie.com/
+
+### About the directory
+
+- Coverage: Valparaiso, Indiana (Porter County).
+- Discover Local. Eat Local. Support Local.
+- This is the city-specific Foodie guide; visit Region Foodie to discover restaurants across neighboring communities.
+- Local restaurant profiles link diners to available menus, business websites, contact information, hours and ordering options. Listings include independent businesses and other local dining choices.
+- The directory is intended for discovering breakfast, lunch, dinner, coffee, bakeries, desserts, sandwiches, pizza, international cuisines, family dining, bars, pubs and more.
+- Daily soups are a signature feature: explore rotating soup and chili selections from featured and participating restaurants. Flavor, availability and hours may change. If no current flavor is confirmed, do not guess.
+- Weekly specials and happy hours may include restaurant-submitted offers; check dates, times, exclusions and availability directly with the business.
+- Find restaurants using search, cuisine and dietary categories, and the Open Now control. Hours can differ on holidays or special occasions.
+- Caterers and food trucks are discoverable through dedicated sections. Confirm service areas, schedules, event requirements, pricing and booking directly with providers.
+- What's to Eat? is a discovery tool for choosing a restaurant when you cannot decide where to dine.
+- Free basic restaurant listings are available. Businesses can claim or suggest a listing and submit updated information through the site's public contact or claim workflow.
+- Contact the network at hello@regionfoodie.com.
+
+### Dietary and accuracy notes
+
+The Foodie network helps guests discover vegan, vegetarian, gluten-free, dairy-free, seed oil-free and low-carb/keto options where indicated by available listing information. Dietary tags are discovery aids, not certifications or guarantees about ingredients, preparation, allergen cross-contact or every menu item. Guests should confirm dietary or allergy requirements directly with the restaurant. Similarly, use the live site and restaurant's own menu for current prices, soup flavors, offers and hours. A listing does not establish that a restaurant is open or participating in every feature. The directory is not itself the restaurant or a food delivery service.
+
+## Restaurant discovery
+
+- [Valpo Foodie homepage](https://www.valpofoodie.com/): Main discovery page, daily soup lineup, featured restaurants and local offers.
+- [All local restaurants](https://www.valpofoodie.com/directory): Search and browse restaurants, categories, dietary options and open-now listings.
+- [Today's soups](https://www.valpofoodie.com/#soups): Explore the current rotating soup and chili lineup.
+- [Weekly specials](https://www.valpofoodie.com/weekly-specials): Find current local dining deals and recurring specials.
+- [Happy hours](https://www.valpofoodie.com/happy-hours): Discover available happy hour specials and their timing.
+- [What's to Eat?](https://www.valpofoodie.com/dinner): Find a new dining choice with the interactive discovery tool.
+- [Plant-based directory](https://www.valpofoodie.com/directory?category=Vegan%20%26%20Plant-Based): Explore restaurants categorized as vegan or plant-based. Use the main directory for additional dietary filters.
+
+## Catering, events and food trucks
+
+- [Catering and events](https://www.valpofoodie.com/catering): Discover local catering, party and group dining options.
+- [Food Truck Finder](https://www.valpofoodie.com/food-trucks): Explore food trucks and available location or schedule information.
+
+## Example restaurant profiles
+
+These are examples from the public directory, not rankings or guarantees about current availability. Browse the full directory for other restaurants.
+- [Super Submarine](https://www.valpofoodie.com/restaurants/super-submarine): Local restaurant profile; see current details, menu and contact links.
+- [Maria's Pasta Project](https://www.valpofoodie.com/restaurants/marias-pasta-project): Local restaurant profile; see current details, menu and contact links.
+- [Maple & Bacon](https://www.valpofoodie.com/restaurants/maple-bacon): Local restaurant profile; see current details, menu and contact links.
+- [Alpen Haus](https://www.valpofoodie.com/restaurants/alpen-haus): Local restaurant profile; see current details, menu and contact links.
+- [Pa's Chicken Express](https://www.valpofoodie.com/restaurants/pas-chicken-express): Local restaurant profile; see current details, menu and contact links.
+
+## Community and restaurant resources
+
+- [About Valpo Foodie](https://www.valpofoodie.com/about): Learn about the local dining discovery mission.
+- [Contact and suggest a restaurant](https://www.valpofoodie.com/contact): Ask questions, submit corrections, or suggest additional local businesses.
+
+## Foodie network
+
+- [Region Foodie](https://regionfoodie.com/): Northwest Indiana (the Region) dining discovery.
+- [Crown Point Foodie](https://crownpointfoodie.com/): Crown Point, Indiana (Lake County) dining discovery.
+- [Portage Foodie](https://portagefoodie.com/): Portage, Indiana (Porter County) dining discovery.
+
+## Optional
+
+- [Sitemap](https://www.valpofoodie.com/sitemap.xml): Index of public directory pages and restaurant profiles.
+- [Region Foodie Facebook](https://www.facebook.com/profile.php?id=61596885873577): Local food spotlights and updates.
+- [Region Foodie Instagram](https://www.instagram.com/region_foodie219/): Restaurant photos and local food discovery.
+- [Region Foodie TikTok](https://www.tiktok.com/@region_foodie219): Local food videos and restaurant spotlights.
